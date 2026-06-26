@@ -1,0 +1,38 @@
+[
+  {
+    "id": 1,
+    "nombre": "Royal Canin Weight Control",
+    "precio": 5000,
+    "imagen": "Alimento_perro.webp"
+  },
+  {
+    "id": 2,
+    "nombre": "Juguete para gato",
+    "precio": 2000,
+    "imagen": "Juguete_gato.webp"
+  },
+  {
+    "id": 3,
+    "nombre": "Piedras sanitarias",
+    "precio": 3500,
+    "imagen": "Piedras_gato.webp"
+  },
+  {
+    "id": 4,
+    "nombre": "Pelota para perro",
+    "precio": 1800,
+    "imagen": "Pelota_perro.jpg"
+  },
+  {
+    "id": 5,
+    "nombre": "Correa regulable",
+    "precio": 4200,
+    "imagen": "correa_perro.jpg"
+  },
+  {
+    "id": 6,
+    "nombre": "Cucha acolchada",
+    "precio": 16500,
+    "imagen": "Cucha_perro.webp"
+  }
+]
